@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist_electron/
+build/
+.vercel/
+.netlify/
+
+# Environment & secrets (NEVER commit)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# App data & uploads (runtime)
+uploads/
+data/db.json
+data/*.db
+data/*.sqlite
+
+# Logs & caches
+*.log
+npm-debug.log*
+.npm
+.cache/
+.turbo/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Optional local tools
+*.tsbuildinfo
